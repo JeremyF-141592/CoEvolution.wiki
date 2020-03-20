@@ -3,4 +3,4 @@
 
 TODO : class diagram, full mindmap
 
-![POET Mindmap](https://imgur.com/a/TQg5lj6)
+![POET Mindmap](https://imgur.com/a/TQg5lj6.png)
