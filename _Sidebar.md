@@ -6,5 +6,5 @@ Implemented algorithms
 * [Experiments](Experiments)
 
 Code
-* [Shared-Parameters](Shared Parameters)
-* [Abstract-classes](Abstract classes)
+* [Shared Parameters](Shared-Parameters)
+* [Abstract classes](Abstract-classes)
