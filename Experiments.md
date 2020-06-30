@@ -1,16 +1,16 @@
 # todo 
 
 Currently established objectives :
-* raw fitness **as** local objective
-* p-mean fitness over environments **as** generalist objective
-* knn over genetotype **as** local novelty
-* knn over genetotype **as** generalist novelty
-* PATA-EC (changes in agent ranking over environments) **as** environment novelty
+* raw fitness **as local objective**
+* p-mean fitness over environments **as generalist objective**
+* knn over genetotype **as local novelty**
+* knn over genetotype **as generalist novelty**
+* PATA-EC (changes in agent ranking over environments) **as environment novelty**
 
 To be tested objectives : 
-* learning progress (predicted state error via _experts_) **as** environment objective
-* knn over reduced dimension BC (PCA / auto-encoder) **as** local novelty
-* inverted PATA-EC (changes in environment ranking over agents) **as** generalist novelty
+* learning progress (predicted state error via _experts_) **as environment objective**
+* knn over reduced dimension BC (PCA / auto-encoder) **as local novelty**
+* inverted PATA-EC (changes in environment ranking over agents) **as generalist novelty**
 
 | a  | nice | table       |   |   |
 |----|------|-------------|---|---|
