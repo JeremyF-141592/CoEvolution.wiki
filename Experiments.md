@@ -2,7 +2,7 @@
 
 |    | Benchmark 2D | Benchmark 80D  | BipedalWalker | CollectBall |
 |----|------|-------------|---|---|
-| **POET** | clearly avoids non optimal generalist solutions <br> to maximize fitness | **in progress** | small execution, results similar to UberAI |  **in progress** |
+| **POET** | clearly avoids non optimal generalist solutions <br> to maximize fitness | **in progress** | 1 small execution, results similar to UberAI |  **in progress** |
 | **NNSGA** |  finds multiple non optimal generalist solutions | **in progress** | **in progress** | **in progress**  |
 |    |      |             |   |   |
 |  _Notes_  | biased by design | probably quite biased as well | costly |   |
