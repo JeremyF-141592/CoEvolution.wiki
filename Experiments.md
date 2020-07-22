@@ -11,7 +11,7 @@
 
 Currently established objectives :
 * raw fitness **as local objective**
-* p-mean fitness over environments **as generalist objective**
+* quantile of fitness over environments **as generalist objective**
 * knn over genetotype **as local novelty**
 * knn over genetotype **as generalist novelty**
 * PATA-EC (changes in agent ranking over environments) **as environment novelty**
