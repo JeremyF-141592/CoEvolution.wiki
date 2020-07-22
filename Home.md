@@ -1,5 +1,3 @@
-# CoEvolution
-
 This repository aims to implement multiple co-evolution algorithms designed for simulated reinforcement learning.
 
 All work is one as part of an Internship at l'*Institut des Systèmes Intelligents et de Robotique* (ISIR), Sorbonne Université, Paris. 
@@ -40,7 +38,7 @@ Some environments in the repository also need they own packages, including but n
  
  Details can be found the "Environments" section of the wiki.
  
-  # Quick-start
+# Quick-start
   
   The main configuration file, **Parameters.py** uses differed imports to synchronise parts of the code and to make modulation easier. The main parts that may need to be changed often are environments, agents and optimizers. Theses three can be anything inherited from abstract classes defined in ./Templates, defaults are :
   * gym BipedalWalkerV2 with CPPN-drawn landscapes
@@ -54,4 +52,4 @@ Some environments in the repository also need they own packages, including but n
   
   Arguments can be written directly in the shell (--*arg* %d), and are detailed in each algorithm's main file.
   
-  It is possible to resume any execution with the argument --resume *\*folder\**, loading the last indexed Iteration_%d file, archive if needed and the file *commandline_args.txt* containing previous execution arguments.
+  It is possible to resume any execution with the argument --resume_from *\*folder\**, loading the last indexed Iteration_%d file, archive if needed and the file *commandline_args.txt* containing previous execution arguments.
