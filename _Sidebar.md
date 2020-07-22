@@ -1,10 +1,10 @@
 * [Home](Home)
 
-Implemented algorithms
-* [Overview](Overview)
-* [Hyper-parameters](Hyper-parameters)
+Overview
+* [Algorithms](Algorithms)
+* [Environments](Environments)
 * [Experiments](Experiments)
 
-Code
-* [Shared Parameters](Shared-Parameters)
-* [Abstract classes](Abstract-classes)
+Getting into the code
+* [Structure](Structure)
+* [Parameters](Parameters)
