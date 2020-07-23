@@ -7,7 +7,7 @@
 |    |      |             |   |   |
 |  _Notes_  | biased by design | probably quite biased as well | costly |   |
 
-# todo 
+# Todo 
 
 Currently established objectives :
 * raw fitness **as local objective**
@@ -16,8 +16,9 @@ Currently established objectives :
 * knn over genetotype **as generalist novelty**
 * PATA-EC (changes in agent ranking over environments) **as environment novelty**
 
-To be tested objectives : 
-* learning progress (predicted state error via _experts_) **as environment objective**
+Objectives that might be tested : 
+* learning progress **as environment objective**
+* Adhoc BC **as local novelty**
 * knn over reduced dimension BC (PCA / auto-encoder) **as local novelty**
 * inverted PATA-EC (changes in environment ranking over agents) **as generalist novelty**
 
