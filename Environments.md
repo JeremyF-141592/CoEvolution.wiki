@@ -15,7 +15,9 @@ Re-implementation of the environment used in POET Enhanced (Wang, R. et al. 2020
 The environment is based on open-ai gym BipedalWalker, but here the landscape is drawn by a Convolutionnal Pattern Producing Network (CPPN) evolved with NeuroEvolution of Augmenting Topologies (NEAT).
 
 **Requirements**
+
 Gym (https://github.com/openai/gym)
+
 neat-python (https://github.com/CodeReclaimers/neat-python)
 
 # CollectBall
@@ -28,6 +30,7 @@ The controller controls both wheels and a "grabbing value" indicating if the rob
 Environment mutation corresponds to a translation of the balls + translation and rotation of the initial position of the robot at the start of one episode. The goal is positionned at the initial position of the robot.
 
 **Requirements**
+
 pyFastSim (https://github.com/alexendy/pyfastsim)
 
 # Custom CartPole
@@ -35,4 +38,5 @@ pyFastSim (https://github.com/alexendy/pyfastsim)
 Open-ai gym CartPole, the mutation corresponds to uniform random variation of pole length, pole mass and cart mass.
 
 **Requirements**
+
 Gym (https://github.com/openai/gym)
