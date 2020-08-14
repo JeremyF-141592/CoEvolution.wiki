@@ -41,9 +41,9 @@ pyFastSim (https://github.com/alexendy/pyfastsim)
   <light_sensor angle="-20" color="1" angular_range="50"/>
   <light_sensor angle="20" color="1" angular_range="50"/>
 
-  <laser range="100" angle="45"/>
-  <laser range="100" angle="0"/>
-  <laser range="100" angle="-45"/>
+  \<laser range="100" angle="45"/>
+  \<laser range="100" angle="0"/>
+  \<laser range="100" angle="-45"/>
 
 ### Medium - 15 sensors + bumpers 
   <light_sensor angle="0" color="0" angular_range="10"/>
@@ -58,11 +58,11 @@ pyFastSim (https://github.com/alexendy/pyfastsim)
   <light_sensor angle="25" color="1" angular_range="40"/>
   <light_sensor angle="65" color="1" angular_range="40"/>
   
-  <laser range="100" angle="60"/>
-  <laser range="100" angle="30"/>
-  <laser range="100" angle="0"/>
-  <laser range="100" angle="-30"/>
-  <laser range="100" angle="-60"/>
+  \<laser range="100" angle="60"/>
+  \<laser range="100" angle="30"/>
+  \<laser range="100" angle="0"/>
+  \<laser range="100" angle="-30"/>
+  \<laser range="100" angle="-60"/>
 
 ### Big - 21 sensors + bumpers 
   <light_sensor angle="0" color="0" angular_range="30"/>
@@ -81,13 +81,13 @@ pyFastSim (https://github.com/alexendy/pyfastsim)
   <light_sensor angle="60" color="1" angular_range="30"/>
   <light_sensor angle="90" color="1" angular_range="30"/>
   
-  <laser range="200" angle="60"/>
-  <laser range="200" angle="40"/>
-  <laser range="200" angle="20"/>
-  <laser range="200" angle="0"/>
-  <laser range="200" angle="-20"/>
-  <laser range="200" angle="-40"/>
-  <laser range="200" angle="-60"/>
+  \<laser range="200" angle="60"/>
+  \<laser range="200" angle="40"/>
+  \<laser range="200" angle="20"/>
+  \<laser range="200" angle="0"/>
+  \<laser range="200" angle="-20"/>
+  \<laser range="200" angle="-40"/>
+  \<laser range="200" angle="-60"/>
 
 # Custom CartPole
 
