@@ -1,32 +1,22 @@
 # Active Experiments Status
 
-### NNSGA Global / Local - CollectBall Medium **2 runs**
-> 500k episodes budget - 20 active environments - 30 local iterations / 30 global iterations
+### NNSGA - PATA-EC VS KNN novelty
+`CollectBall, 1M evaluations, 5 independant runs of each`
 
-### NNSGA Global / Local - CollectBall Medium **2 runs**
-> 500k episodes budget - 20 active environments - 30 local iterations / 30 global iterations, generalisation <=> mean of fitness
+### NNSGA - Fixed environments Hard VS Hard+Easy VS Easy VS Selected environments
+`CollectBall, 1M evaluations, 5 independant runs of each`
 
-### NNSGA Global / Local - CollectBall Medium **2 runs**
-> 500k episodes budget - 10 active environments - 30 local iterations / 30 global iterations
+### NNSGA - Generalisation objective - Minimum VS Mean
+`CollectBall, 1M evaluations, 5 independant runs of each`
 
-### NNSGA Global / Local - CollectBall Medium **2 runs**
-> 500k episodes budget - 10 active environments - 30 local iterations / 30 global iterations, generalisation <=> mean of fitness
-
-### NNSGA Global / Local - CollectBall Big **1 run**
-> 500k episodes budget - 10 active environments - 30 local iterations / 30 global iterations, Predefined HARD environments
-
-### NNSGA Global / Local - CollectBall Medium **1 run**
-> 500k episodes budget - 10 active environments - 30 local iterations / 30 global iterations, Predefined HARD environments
-
-### NNSGA Global / Local - CollectBall Medium **1 run**
-> 500k episodes budget - 10 active environments - 30 local iterations / 30 global iterations, Predefined PROGRESSIVE environments
+### POET with additionnal reward
+`CollectBall, 1M evaluations, 5 independant runs`
 
 
 ***
 
 # To be executed
 
-### NNSGA - PATA-EC vs KNN novelty
 
 ### POET - CollectBall with additionnal reward
 
