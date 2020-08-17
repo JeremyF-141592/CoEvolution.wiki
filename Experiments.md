@@ -18,9 +18,7 @@
 # To be executed
 
 
-### POET - CollectBall with additionnal reward
-
-### NNSGA - PATA-EC vs KNN novelty
+### Evolution Strategies (Sallimans 2017)
 
 
 ***
