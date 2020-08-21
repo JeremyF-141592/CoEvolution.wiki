@@ -53,25 +53,3 @@ Some environments in the repository also need they own packages, including but n
   
   It is possible to resume any execution with the argument --resume_from *\*folder\**, loading the last indexed Iteration_%d file, archive if needed and the file *commandline_args.txt* containing previous execution arguments.
 
-### Using Ipyparallel with PBS
-
-The configuration that was used to work with PBS needs the following additions in the ./ipython/profile_default/ipcontroller_config.py file : ` c.HubFactory.ip = "*"`
-
-In order to submit a job with N process, proceed to start ipcontroller in the working directory, wait for the controller to be ready, start ipengine with mpiexec, wait for the engines to be ready and only then the algorithm can be started.
-
-Using a python virtualenv on which ipyparallel is installed, and adding the --q and -q option to minimize the logs, the code is as follows :
-
-
-    source /home/$USER/venv/bin/activate
-    ipcontroller --q &
-    sleep 20
-    mpiexec -n 96 -q ipengine &
-    sleep 50
-    python Main_poet.py 
-
-
-Be sure to load the required modules.
-
-
-
-
