@@ -4,7 +4,7 @@ The code structure was designed around the idea that an unique class is imported
 
 Many scripts in the repository import the Configuration, and the Configuration itself imports through the function `.make()` all the shared elements needed throughout the execution. The Configuration centralizes the ipcluster interface and variables such as the type of agents, the type of environments, the type of optimizers and the archive.
 
-The Configuration mainly defines an **agentFactory**, an **environmentFactory** and a **metric**.
+The Configuration mainly defines an **agentFactory**, an **environmentFactory**, a **metric** and an **optimizer**.
 
 # Agents and Environments
 
@@ -17,6 +17,12 @@ The corresponding factories are intended to be classes that can generate new age
 A metric is a function used to do post-treatment of an environment-agent interaction. If one needs to do a certain transformation of the fitness according the trajectory an agent took in the state space throughout its evaluation, the transformation happens there.
 
 All metrics are meant to be defined in Utiils/Metrics.py
+
+# Optimizer
+
+The optimizer is used for gradient based approaches. In POET, the local optimisation is made by doing a stochasting evaluation of a gradient and applying a step forward using the Adam optimizer.
+
+The optimizer is designed to assign the step to a given gradient estimation and a set of parameters, defining the state an agent is currently in regarding to its learning process. (e.g. the amount of previous steps taken, used to reduce the current step size)
 
 # Data saving
 
