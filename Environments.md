@@ -1,13 +1,5 @@
 Any environment should be able to _evolve_, it is the only requierement in order to be implemented. The corresponding abstract class intends an environments to be used as a function taking in an agent and returning a fitness + observation.
 
-# Distance Benchmark
-
-In this benchmark, an agent is considered a point in a N-dimensional real space. The environment is parameterized to have a set of "specialist" reference points, and a set of "generalist" reference points in the same space. Each of the reference point have a predefined associated fitness, and the fitness of an agent is given by the mean of fitness of each reference point pondered by the inverse squared distance between the agent and the reference points. It follows that the agent maximizing fitness for any environment is the one directly placed on the reference point with the maximum fitness.
-In a mutation, the specialist points are moved uniformly in space as the generalist points stays still. 
-By doing this, the fitness of an agent placed on a generalist reference point is invariant to environment mutation.
-
-This benchmark allows one to evaluate a tendency of an algorithm to follow fitness maxima as the environment mutates instead of finding invariant solutions. It is however difficult to maximize fitness in such an environment, because the fitness is by design locally convex around every reference point.
-
 # BipedalWalkerCPPN
 
 
@@ -96,3 +88,20 @@ Open-ai gym CartPole, the mutation corresponds to uniform random variation of po
 **Requirements**
 
 Gym (https://github.com/openai/gym)
+
+
+# 2D Benchmark
+
+In this benchmark, the agent is considered to be a real number, and the environment is considered to be also a real number. Both of these values maps onto a fitness, such that if x is the agent and y the environment, their fitness is f(x,y).
+
+The function f, whichs maps the fitness of each environments, is defined directly in the environment file `Benchmark2D.py`.
+
+The results of one execution can then be visualized on a 2D plot, via the `AnalysisTools/Benchmark2DAnimation.py` script.
+
+# Distance Benchmark
+
+In this benchmark, an agent is considered a point in a N-dimensional real space. The environment is parameterized to have a set of "specialist" reference points, and a set of "generalist" reference points in the same space. Each of the reference point have a predefined associated fitness, and the fitness of an agent is given by the mean of fitness of each reference point pondered by the inverse squared distance between the agent and the reference points. It follows that the agent maximizing fitness for any environment is the one directly placed on the reference point with the maximum fitness.
+In a mutation, the specialist points are moved uniformly in space as the generalist points stays still. 
+By doing this, the fitness of an agent placed on a generalist reference point is invariant to environment mutation.
+
+This benchmark allows one to evaluate a tendency of an algorithm to follow fitness maxima as the environment mutates instead of finding invariant solutions. It is however difficult to maximize fitness in such an environment, because the fitness is by design locally convex around every reference point.
