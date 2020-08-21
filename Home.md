@@ -62,7 +62,7 @@ In order to submit a job with N process, proceed to start ipcontroller in the wo
 Using a python virtualenv on which ipyparallel is installed, and adding the --q and -q option to minimize the logs, the code is as follows :
 
 
-    source /home/fersulaj/venv/bin/activate
+    source /home/$USER/venv/bin/activate
     ipcontroller --q &
     sleep 20
     mpiexec -n 96 -q ipengine &
