@@ -1,7 +1,7 @@
 * [Home](Home)
 
 Overview
-* [Setting up and analysing experiments](Setting-up-and-analysing-an-experiment)
+* [Setting up and analysing experiments](Setting-up-and-analysing-experiments)
 * [Algorithms](Algorithms)
 * [Environments](Environments)
 * [Experiments](Experiments)
