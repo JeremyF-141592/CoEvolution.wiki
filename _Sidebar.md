@@ -8,4 +8,3 @@ Overview
 
 Getting into the code
 * [Structure](Structure)
-* [Parameters](Parameters)
