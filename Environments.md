@@ -92,7 +92,7 @@ Gym (https://github.com/openai/gym)
 
 # 2D Benchmark
 
-In this benchmark, the agent is considered to be a real number, and the environment is considered to be also a real number. Both of these values maps onto a fitness, such that if x is the agent and y the environment, their fitness is f(x,y).
+In this benchmark, the agent is considered to be a real number, and the environment is considered to be also a real number. Both of these values maps onto a fitness, such that if x is the agent and y the environment, their fitness is f(x,y). This benchmark makes a clear and visual representation of an expected behaviour, it has however the downside of being quite far from a real physical simulation. Some mecanisms that work in more complex simulation might not work here and vice-versa. PATA-EC is an exemple of ineffective mecanism in this benchmark. 
 
 The function f, whichs maps the fitness of each environments, is defined directly in the environment file `Benchmark2D.py`.
 
