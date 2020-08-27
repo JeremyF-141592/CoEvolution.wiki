@@ -23,9 +23,10 @@ More details can be found in the "Algorithms" section of the wiki.
  
  # Dependencies
  
- **Python 3.4 is required**, due to the frequent use of f-strings.
+ **Python 3.6 is required**, due to the frequent use of f-strings. The package f2format (https://github.com/pybpc/f2format) may come in handy.
  
- Main package dependencies are :
+ Main package dependencies are as follow :
+ * Numpy / Matplotlib / Scipy
  * Ipyparallel (https://github.com/ipython/ipyparallel)
  * Gym (https://github.com/openai/gym)
  
@@ -37,19 +38,18 @@ Some environments in the repository also need they own packages, including but n
  
  Details can be found the "Environments" section of the wiki.
  
-# Quick-start
+  # Quick-start
   
-  The main configuration file, **Parameters.py** uses differed imports to synchronise parts of the code and to make modulation easier. The main parts that may need to be changed are environments, agents and optimizers. Theses three can be anything inherited from abstract classes defined in ./ABC, defaults are :
+  The main configuration file, **Parameters.py** uses differed imports to synchronise parts of the code and to make modulation easier. The main parts that may need to be changed often are environments, agents and optimizers. Theses three can be anything inherited from abstract classes defined in ./ABC, defaults are :
   * gym BipedalWalkerV2 with CPPN-drawn landscapes
   * Numpy fully-connected NN with tanh activation
   * Adam optimizer
  
-  In order to run any of the main algorithms, one needs to start an ipyparallel cluster beforehand. The cluster's controller must run in the root directory of the repository, otherwise python imports may fail. As an exemple, running POET Enhanced with default arguments and a local cluster of 32 process :
+  In order to run any of the main algorithms, one needs to start an ipyparallel cluster beforehand, which needs to be accessible in the same folder as the file that needs to run. As an exemple, running POET Enhanced with default arguments and a local cluster of 32 process :
   > ipcluster start -n 32
   
   > python POET_Main.py
   
-  Arguments can be written directly in the shell (--*arg* %d), and are detailed in each algorithm's main file.
+  Arguments can be written directly in the shell (--*arg* %d), arguments informations can be displayed with --h or --help.
   
-  It is possible to resume any execution with the argument --resume_from *\*folder\**, loading the last indexed Iteration_%d file, archive if needed and the file *commandline_args.txt* containing previous execution arguments.
-
+  It is possible to resume any execution with the argument --resume_from *\*folder\**, loading the last indexed Iteration_%d file, archive if needed and the file *Hyperparameters.json* containing previous execution arguments.
