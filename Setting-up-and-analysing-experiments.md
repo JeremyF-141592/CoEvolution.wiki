@@ -57,7 +57,7 @@ Using a python virtualenv on which ipyparallel is installed, and adding the --q 
     python Main_poet.py 
 
 
-Be sure to load the appropriate modules if needed.
+Be sure to load the appropriate modules.
 
 # Analysing an experiment
 
