@@ -26,4 +26,4 @@ The algorithm is split into 3 parts :
 
 For each part, we use the NSGA-II algorithm on a set of objectives. As of the 28th of August 2020, experiments have shown that local optimisation does not significantly increase the performance of the algorithm.
 
-![NNSGA pseudo code](https://imgur.com/gTh7k2s)
+![NNSGA pseudo code](https://i.imgur.com/gTh7k2s.png)
