@@ -8,7 +8,7 @@ The Configuration mainly defines an **agentFactory**, an **environmentFactory**,
 
 # Agents and Environments
 
-Agents and Environments are objects that implement their correponding abstract classes from the ABC/ folder. The environment must therefore implement a .__call__() method, taking in an agent as an argument and returning the result of a **metric**. 
+Agents and Environments are objects that implement their correponding abstract classes from the ABC/ folder. The environment must therefore implement a .\_\_call\_\_() method, taking in an agent as an argument and returning the result of a **metric**. 
 
 The corresponding factories are intended to be classes that can generate new agents or environments according to predefined generation parameters.
 
