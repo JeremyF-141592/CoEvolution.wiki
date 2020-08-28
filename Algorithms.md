@@ -3,6 +3,11 @@
 
 NSGA-II is an elitist evolutionary algorithm, in which the selection of individuals at each generation is made according the pareto-dominance relation on a set of objectives.
 
+# Evolution Strategies
+    Salimans, T., Ho, J., Chen, X., Sidor, S., & Sutskever, I. (2017). Evolution strategies as a scalable alternative to reinforcement learning. 
+
+ES is an algorithm that perform local fitness optimisation in a stochastic gradient evaluation fashion, by randomly sampling the policy's parameters around the current best policy. 
+
 # POET
 
     Wang, R., Lehman, J., Clune, J., & Stanley, K. O. (2019). Paired open-ended trailblazer (poet): Endlessly generating increasingly complex and diverse learning environments and their solutions.
