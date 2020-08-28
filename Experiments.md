@@ -6,6 +6,7 @@ It has appeared that the 2D benchmark does not reflect the true potential of som
 # Test performances
 
 The main results are available in the "Results" folder.
+
 We found that Evolution Strategies (and therefore POET) does not perform well with sparse reward. We also found that the selection of environment is beneficial to the agent learning, compared to a fixed set of environments and to randomly generated new environments at each generation. Lastly, we found that the Local iterations in NNSGA does not significantly improve the performances of the generalist population.
 
 
